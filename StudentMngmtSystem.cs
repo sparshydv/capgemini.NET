@@ -13,7 +13,7 @@ namespace StudentMngmtSystem
         public void AcceptStudentDetails()
         {
             System.Console.WriteLine("   Student Management System    ");
-            System.Console.WriteLine("-------------------------------");
+           
 
             Console.WriteLine("Enter Roll No:");
             sObj.RollNo=Int32.Parse(Console.ReadLine());
